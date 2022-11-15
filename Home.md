@@ -1,1 +1,1 @@
-Welcome to the EGamePlay wiki!
+- [AbilityEffect](https://github.com/m969/EGamePlay/wiki/7.AbilityEffect) （技能效果应用流程）
